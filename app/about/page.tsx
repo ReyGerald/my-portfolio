@@ -10,9 +10,9 @@ export const metadata = {
 
 export default function AboutPage() {
   const achievements = [
-    { title: 'Projects Completed', value: '10+' },
-    { title: 'Years Coding', value: '3+' },
-    { title: 'Tech Skills', value: '15+' },
+    { title: 'Projects Completed', value: '5+' },
+    { title: 'Years Coding', value: '2+' },
+    { title: 'Seminars Attended', value: '5+' },
     { title: 'Currently At', value: 'UB' },
   ]
 
@@ -42,7 +42,7 @@ export default function AboutPage() {
                     I&apos;m Rey Gerald, a Computer Science student at University of Bohol. I started learning to code because I wanted to build things that actually work, and I haven&apos;t stopped since.
                   </p>
                   <p>
-                    I spend a lot of time building web applications with React, Next.js, and Node.js. I like working on full-stack projects where I can touch both the frontend and backend, because understanding the whole picture helps me build better solutions.
+                    I spend a lot of time building web applications with HTML,CSS,Javacript. I like working on programming projects where I can touch both the frontend and backend, because understanding the whole picture helps me build better solutions.
                   </p>
                   <p>
                     When I&apos;m not coding, I&apos;m checking out what&apos;s new in tech or helping others learn. I believe in learning by doing, which is why most of my skills come from working on real projects rather than just courses.

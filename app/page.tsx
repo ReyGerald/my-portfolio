@@ -24,7 +24,7 @@ export default function Home() {
               <span className="gradient-text">Rey Gerald Timaan</span>
             </h1>
             <p className="text-xl md:text-2xl text-foreground/80 mb-8">
-              Computer Science Student | Full Stack Developer | Problem Solver
+              Computer Science Student | Programmer | Problem Solver
             </p>
             <p className="text-lg text-foreground/60 mb-12 max-w-2xl mx-auto">
               Building innovative solutions with modern web technologies. Passionate about creating elegant, scalable applications that make a difference.
